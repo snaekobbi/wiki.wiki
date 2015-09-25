@@ -1,0 +1,1 @@
+This page shall have info about the release procedure.
