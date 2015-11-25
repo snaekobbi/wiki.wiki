@@ -36,6 +36,43 @@ The MTM script currently has no CSS support and only uses options.
 
 In this section we will make a comparison of the current systems' configuration possibilities. We can use it as a starting point for the configuration requirements for this system (next section).
 
+<table>
+<thead>
+<tr>
+<th rowspan="2">Configuration</th>
+<th rowspan="2">Type</th>
+<th colspan="6">Required for</th>
+<th colspan="3">Related to</th>
+<th rowspan="2">CSS support</th>
+</tr>
+<tr>
+<th>Celia</th>
+<th>Dedicon</th>
+<th>MTM</th>
+<th>NLB</th>
+<th>Nota</th>
+<th>SBS</th>
+<th>output medium</th>
+<th>transformation</th>
+<th>other</th>
+</tr>
+</thead>
+<tr>
+<td>foo</td>
+<td>option</td>
+<td>x</td>
+<td></td>
+<td>x</td>
+<td>x</td>
+<td></td>
+<td></td>
+<td></td>
+<td>x</td>
+<td></td>
+<td>x</td>
+</tr>
+</table>
+
 ## Requirements
 
 In this section we will collect the configuration requirements for the system.
