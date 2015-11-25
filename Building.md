@@ -21,8 +21,8 @@ by packaging them into a special kind of JAR file (see
 e.g. [liblouis-nar](https://github.com/liblouis/liblouis-nar)).
 
 As a result of this approach, components only need to be built locally
-when changes have been made to them and they need to be tested or used
-in other components. These development versions must be marked as
+when changes have been made to them and need to be tested or used in
+other components. These development versions must be marked as
 "snapshots". Although theoretically possible, it does not make a lot
 of sense to rebuild artifacts that have already been released. Maven
 has a rule that says versions must always be snapshots except in a
@@ -30,13 +30,34 @@ has a rule that says versions must always be snapshots except in a
 version number. Because when under development an artifact (snapshot)
 can change from one day to the other, no released versions should ever
 depend on a snapshot. Snapshot dependencies between components that
-live in different source repositories are also best avoided as much as
-possible.
+live in different source repositories are also best kept to a minimum.
 
 The components below are listed in the order they need to be built.
 
 ### [pipeline-mod-braille][]
-The version is declared in both `parent/pom.xml` and `bom/pom.xml` and is chosen to match the version of the next [pipeline-assembly](#pipeline-assembly).
+
+pipeline-mod-braille is special in that it is a multi-module
+project. The modules have inter-dependencies as well as external
+dependencies. All modules can be built at once by invoking `mvn` from
+the root directory of the project (the "aggregator"). The build order
+is determined by Maven. If only a single module has changes since it
+was last built, it suffices to rebuild that single module.
+
+In order to avoid having to release *all* modules whenever a single
+module is released, every module is disabled after each release (by
+removing it from the aggregator), and modules are enabled again as
+soon as they have changes in the code. Important is that whenever a
+module is enabled and you want to use that snapshot elsewhere, you
+should also update that module's version number in `bom/pom.xml`, the
+so called "**B**ill **o**f **M**aterials". The purpose of the BoM is
+to be a central record of the version numbers of all modules and
+external dependencies that can be imported by every module and every
+external project that wishes to use a braille module or the braille
+modules as a whole.
+
+The version of the braille modules as a group is declared in both
+`parent/pom.xml` and `bom/pom.xml` and is chosen to match the version
+of the next [pipeline-assembly](#pipeline-assembly).
 
 #### Dependencies
 - liblouis
@@ -45,7 +66,7 @@ The version is declared in both `parent/pom.xml` and `bom/pom.xml` and is chosen
 - braille-utils
 - libhyphen
 
-The versions of the dependencies are declared in `bom/pom.xml`.
+The versions of these external dependencies are declared in `bom/pom.xml`.
 
 #### Build instructions
 ```sh
@@ -60,7 +81,11 @@ The version is declared in `pom.xml`.
 #### Dependencies
 - [pipeline-mod-braille](#pipeline-mod-braille)
 
-The version of `braille-modules-bom` in `pom.xml` must match the version of [pipeline-mod-braille](#pipeline-mod-braille), and all modules and dependencies (incl. transitive) from [pipeline-mod-braille](#pipeline-mod-braille) should be included in `copy-pipeline-bundles` resp. `copy-libs-bundles`.
+The version of `braille-modules-bom` in `pom.xml` must match the
+version of [pipeline-mod-braille](#pipeline-mod-braille), and all
+modules and dependencies (including transitive ones) from
+[pipeline-mod-braille](#pipeline-mod-braille) should be included in
+`copy-pipeline-bundles` resp. `copy-libs-bundles`.
 
 #### Build instructions
 ```sh
