@@ -42,8 +42,6 @@ In this section we will make a comparison of the current systems' configuration 
 <th rowspan="2">Configuration</th>
 <th rowspan="2">Type</th>
 <th colspan="6">Required for</th>
-<th colspan="3">Related to</th>
-<th rowspan="2">CSS support</th>
 </tr>
 <tr>
 <th>Celia</th>
@@ -52,9 +50,6 @@ In this section we will make a comparison of the current systems' configuration 
 <th>NLB</th>
 <th>Nota</th>
 <th>SBS</th>
-<th>output medium</th>
-<th>transformation</th>
-<th>other</th>
 </tr>
 </thead>
 <tr>
@@ -66,6 +61,24 @@ In this section we will make a comparison of the current systems' configuration 
 <td>x</td>
 <td></td>
 <td></td>
+</tr>
+</table>
+
+<table>
+<thead>
+<tr>
+<th rowspan="2">Configuration</th>
+<th colspan="3">Related to</th>
+<th rowspan="2">CSS support</th>
+</tr>
+<tr>
+<th>output medium</th>
+<th>transformation</th>
+<th>other</th>
+</tr>
+</thead>
+<tr>
+<td>foo</td>
 <td></td>
 <td>x</td>
 <td></td>
