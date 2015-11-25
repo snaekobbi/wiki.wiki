@@ -4,6 +4,37 @@
 
 ## Building and unit testing individual components
 
+While the system as a whole makes use of several build tools
+([Maven](https://en.wikipedia.org/wiki/Apache_Maven),
+[Gradle](https://en.wikipedia.org/wiki/Gradle),
+[Autotools](https://en.wikipedia.org/wiki/GNU_build_system), etc.),
+the way of connecting the individual components is completely Maven
+based, which means that upon releasing a certain component, the
+artifact is made available ("deployed") in an online Maven repository
+to any component that wants to make use of it. Dependencies are
+resolved and downloaded automatically and do not have to be copied
+explicitely.
+
+Gradle is Maven compatible. Liblouis and Libhyphen are built with
+Autotools, but the binary artifacts are made part of the Maven system
+by packaging them into a special kind of JAR file (see
+e.g. [liblouis-nar](https://github.com/liblouis/liblouis-nar)).
+
+As a result of this approach, components only need to be built locally
+when changes have been made to them and they need to be tested or used
+in other components. These development versions must be marked as
+"snapshots". Although theoretically possible, it does not make a lot
+of sense to rebuild artifacts that have already been released. Maven
+has a rule that says versions must always be snapshots except in a
+"release commit", and that no two release commits may have the same
+version number. Because when under development an artifact (snapshot)
+can change from one day to the other, no released versions should ever
+depend on a snapshot. Snapshot dependencies between components that
+live in different source repositories are also best avoided as much as
+possible.
+
+The components below are listed in the order they need to be built.
+
 ### [pipeline-mod-braille][]
 The version is declared in both `parent/pom.xml` and `bom/pom.xml` and is chosen to match the version of the next [pipeline-assembly](#pipeline-assembly).
 
