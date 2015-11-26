@@ -53,14 +53,24 @@ In this section we will make a comparison of the current systems' configuration 
 </tr>
 </thead>
 <tr>
-<td>foo</td>
+<td>contraction grade</td>
 <td>option</td>
-<td>x</td>
-<td></td>
-<td>x</td>
-<td>x</td>
 <td></td>
 <td></td>
+<td></td>
+<td></td>
+<td>fuldtekst, stor forkortelse, lille forkortelse</td>
+<td></td>
+</tr>
+<tr>
+<td>hyphenation</td>
+<td>option</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>enable/disable</td>
 </tr>
 </table>
 
