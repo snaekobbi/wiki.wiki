@@ -37,42 +37,381 @@ The MTM script currently has no CSS support and only uses options.
 In this section we will make a comparison of the current systems' configuration possibilities. We can use it as a starting point for the configuration requirements for this system (next section).
 
 <table>
-<thead>
-<tr>
-<th rowspan="2">Configuration</th>
-<th rowspan="2">Type</th>
-<th colspan="6">Required for</th>
-</tr>
-<tr>
-<th>Celia</th>
-<th>Dedicon</th>
-<th>MTM</th>
-<th>NLB</th>
-<th>Nota</th>
-<th>SBS</th>
-</tr>
-</thead>
-<tr>
-<td>contraction grade</td>
-<td>option</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>fuldtekst, stor forkortelse, lille forkortelse</td>
-<td></td>
-</tr>
-<tr>
-<td>hyphenation</td>
-<td>option</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>enable/disable</td>
-</tr>
-</table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Configuration</th>
+                    <th colspan="6">Values</th>
+                </tr>
+                <tr>
+                    <th>Celia</th>
+                    <th>Dedicon</th>
+                    <th>MTM</th>
+                    <th>NLB</th>
+                    <th>Nota</th>
+                    <th>SBS</th>
+                </tr>
+            </thead>
+            <tr>
+                <th colspan="7">page layout</th>
+            </tr>
+            <tr>
+                <th>page width</th>
+                <td></td>
+                <td>number</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>number</td>
+            </tr>
+            <tr>
+                <th>page height</th>
+                <td></td>
+                <td>number</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>number</td>
+            </tr>
+            <tr>
+                <th>left margin</th>
+                <td></td>
+                <td>number</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>duplex</th>
+                <td></td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">headers/footers</th>
+            </tr>
+            <tr>
+                <th>levels in footer</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>[0-6]</td>
+            </tr>
+            <tr>
+                <th colspan="7">translation/formatting of text</th>
+            </tr>
+            <tr>
+                <th>contraction grade</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>[0-2]</td>
+                <td>fuldtekst, stor forkortelse, lille forkortelse</td>
+                <td>[0-2]</td>
+            </tr>
+            <tr>
+                <th>hyphenation</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td>enable/disable</td>
+            </tr>
+            <tr>
+                <th>line spacing</th>
+                <td></td>
+                <td>single/double</td>
+                <td></td>
+                <td>single/double</td>
+                <td>single/double</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>tab width</th>
+                <td></td>
+                <td>number</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>languages</th>
+                <td></td>
+                <td></td>
+                <td>values in list</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>capital letters</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+            </tr>
+            <tr>
+                <th>accented letters</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>all detailed, all reduced, only Swiss detailed</td>
+            </tr>
+            <tr>
+                <th>polite forms</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+            </tr>
+            <tr>
+                <th>downshift ordinal numbers</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+            </tr>
+            <tr>
+                <th colspan="7">block elements</th>
+            </tr>
+            <tr>
+                <th>process captions</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>process images</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>process image groups</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>process line groups</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">inline elements</th>
+            </tr>
+            <tr>
+                <th>interpret emphasis as strong</th>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>process note references</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">braille page numbers</th>
+            </tr>
+            <tr>
+                <th>show braille page numbers</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">print page numbers</th>
+            </tr>
+            <tr>
+                <th>show print page numbers</th>
+                <td></td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+            </tr>
+            <tr>
+                <th>force braille page break</th>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">table of contents</th>
+            </tr>
+            <tr>
+                <th>generate TOC</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td>enable/disable</td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>TOC depth</th>
+                <td></td>
+                <td>[1-6]</td>
+                <td></td>
+                <td>[1-6]</td>
+                <td>[1-6]</td>
+                <td>[0-6]</td>
+            </tr>
+            <tr>
+                <th colspan="7">generated content</th>
+            </tr>
+            <tr>
+                <th>ignore document title</th>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>include symbols list</th>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>choice of colophon</th>
+                <td></td>
+                <td>?</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">placement of content</th>
+            </tr>
+            <tr>
+                <th>footnotes placement</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>standard, end of volume, end of level 1, end of level 2, end of level 3, end of level 4</td>
+            </tr>
+            <tr>
+                <th>colophon/metadata placement</th>
+                <td></td>
+                <td></td>
+                <td>start/end of book</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>rear cover placement</th>
+                <td></td>
+                <td></td>
+                <td>start/end of book</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">volumes</th>
+            </tr>
+            <tr>
+                <th>pages</th>
+                <td></td>
+                <td>number</td>
+                <td></td>
+                <td>[0-100]</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>max. pages</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>[0-100]</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>min. pages</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>[0-100]</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th>volume-level TOC</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <th colspan="7">miscellaneous</th>
+            </tr>
+            <tr>
+                <th>SBSForm macros</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>enable/disable</td>
+            </tr>
+        </table>
 
 <table>
 <thead>
