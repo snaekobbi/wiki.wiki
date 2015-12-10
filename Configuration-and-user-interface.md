@@ -368,7 +368,7 @@ In this section we will make a comparison of the current systems' configuration 
                 <td></td>
                 <td>number</td>
                 <td></td>
-                <td>[0-100]</td>
+                <td></td>
                 <td></td>
                 <td></td>
             </tr>
