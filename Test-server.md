@@ -1,1 +1,1 @@
-This page shall have info about the test server including how to use the [test-server-hubot](https://github.com/snaekobbi/test-server-hubot).
+This page shall have info about the test server including how to use the [Ansible script](https://github.com/snaekobbi/test-server-hubot) and [bot](https://github.com/snaekobbi/test-server-hubot) to upgrade it.
