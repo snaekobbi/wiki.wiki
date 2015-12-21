@@ -158,6 +158,8 @@ after each change in the component or one of its dependencies.
 mvn clean package -Pdev-launcher
 ```
 
+Until a certain [bug](https://github.com/daisy/pipeline-assembly/issues/92) is fixed an additional step is required: if you are on Linux run `rm target/dev-launcher/etc/*{mac,windows}*`.
+
 Launch with:
 
 ```sh
