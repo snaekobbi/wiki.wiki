@@ -166,6 +166,8 @@ Launch with:
 target/dev-launcher/bin/pipeline2
 ```
 
+To check if it works, go to e.g. "http://localhost:8181/ws/alive" or "http://localhost:8181/ws/scripts" in your browser.
+
 Note that whenever you want to include a new component, the
 dev-launcher needs to be rebuilt.
 
