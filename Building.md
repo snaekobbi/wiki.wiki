@@ -121,7 +121,7 @@ The versions of these external dependencies are declared in `bom/pom.xml`.
 mvn clean install
 ```
 
-This will also invoke the unit tests.
+This will also invoke the unit tests. Java 7 is recommended.
 
 ### [pipeline-assembly][daisy/pipeline-assembly]
 
@@ -165,6 +165,8 @@ Launch with:
 ```sh
 target/dev-launcher/bin/pipeline2
 ```
+
+The recommended version of Java is 7. Some problems have been experienced with Java 8.
 
 To check if it works, go to e.g. "http://localhost:8181/ws/alive" or "http://localhost:8181/ws/scripts" in your browser.
 
