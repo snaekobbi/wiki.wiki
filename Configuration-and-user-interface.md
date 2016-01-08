@@ -76,7 +76,7 @@ In this section we will make a comparison of the current systems' configuration 
         <th>predefined page formats</th>
         <td></td>
         <td></td>
-        <td><i>A4/FA44</i></td>
+        <td><i>A4, FA44</i></td>
         <td></td>
         <td></td>
         <td></td>
