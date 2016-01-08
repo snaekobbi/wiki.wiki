@@ -36,6 +36,8 @@ The MTM script currently has no CSS support and only uses options.
 
 In this section we will make a comparison of the current systems' configuration possibilities. We can use it as a starting point for the configuration requirements for this system (next section).
 
+Italics indicate desired options which are not in the agency's current system.
+
 <table>
     <thead>
         <tr>
@@ -76,7 +78,7 @@ In this section we will make a comparison of the current systems' configuration 
         <th>predefined page formats</th>
         <td></td>
         <td></td>
-        <td><i>A4, FA44</i></td>
+        <td><i>A4/FA44</i></td>
         <td></td>
         <td></td>
         <td></td>
