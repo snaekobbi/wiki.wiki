@@ -78,11 +78,11 @@ Italics indicate desired options which are not in the agency's current system.
         <th>predefined page formats</th>
         <td></td>
         <td></td>
-        <td><i>A4, FA44</i></td>
+        <td><i>A4/FA44</i></td>
         <td></td>
         <td></td>
         <td></td>
-        <td></td>
+        
     </tr>
     <tr>
         <th>left margin</th>
@@ -144,7 +144,7 @@ Italics indicate desired options which are not in the agency's current system.
         <td></td>
         <td></td>
         <td></td>
-        <td></td>
+        
     </tr>
     <tr>
         <th>line spacing</th>
