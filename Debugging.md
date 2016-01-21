@@ -22,4 +22,4 @@ By using `p:for-each` in your XProc files you can print intermediary documents t
 This will give you more detailed error descriptions compared to when you invoke the XSLT through Calabash.
 
 ### Commenting and print statements
-Often debugging will come down to commenting/uncommenting code and printing messages. In XSLT, `xsl:message` can be used to print messages to STDOUT. The commit [daisy/xproc-maven-plugin@dd72ea3](https://github.com/daisy/xproc-maven-plugin/commit/dd72ea3fab001ad588ec3b860e3a8cf43153212a) is required for this to work.
+Often debugging will come down to commenting/uncommenting code and printing messages. In XSLT, `xsl:message` can be used to print messages to STDOUT when you are running it through XProcSpec. Commit [daisy/xproc-maven-plugin@dd72ea3](https://github.com/daisy/xproc-maven-plugin/commit/dd72ea3fab001ad588ec3b860e3a8cf43153212a) is required for this to work.
